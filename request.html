@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السراج كول | اطلب صيانة</title>
+<meta name="description" content="شركة السراج كول: اطلب صيانة. بيع وتوريد وتركيب وصيانة التكييفات ومعدات المطاعم في القاهرة والجيزة.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="لوجو السراج كول"><span><b>السراج كول</b><small>تكييف ومعدات مطاعم</small></span></a><nav class="main" aria-label="أقسام الموقع"><a href="index.html" data-p="index">الرئيسية</a><a href="ac.html" data-p="ac">التكييفات</a><a href="kitchen.html" data-p="kitchen">معدات المطاعم</a><a href="calculator.html" data-p="calculator">حاسبة التكييف</a><a href="clients.html" data-p="clients">سابقة الأعمال</a><a href="about.html" data-p="about">عن الشركة</a><a href="request.html" data-p="request" aria-current="page">اطلب صيانة</a><a href="contact.html" data-p="contact">تواصل معنا</a></nav><button id="menu" type="button" aria-expanded="false">القائمة</button></div></header>
+<main><div class="pagehead"><div class="wrap"><div class="crumb"><a href="index.html">الرئيسية</a> / اطلب صيانة</div><h1>اطلب صيانة أو خدمة</h1><p>املا البيانات، وهتتفتح رسالة واتساب جاهزة تبعتها.</p></div></div><section class="block white"><div class="wrap"><div class="grid two"><form id="req" novalidate><div class="fields">
+<label>الخدمة<select id="service"><option>صيانة وإصلاح</option><option>تركيب</option><option>فك ونقل</option><option>بيع وتوريد</option><option>عقد صيانة</option><option>معاينة</option></select></label>
+<label>الجهاز<select id="device"><option>تكييف</option><option>تلاجة أو ديب فريزر</option><option>غرفة تبريد</option><option>بوتاجاز أو فرن</option><option>قلاية</option><option>شفاط</option><option>أكتر من جهاز</option></select></label>
+<label>الاسم<input type="text" id="cname" autocomplete="name"></label>
+<label>رقم تليفونك<input type="tel" id="phone" autocomplete="tel" dir="ltr"></label>
+<label class="full">المكان<input type="text" id="place" placeholder="المنطقة واسم المحل لو فيه"></label>
+<label class="full">تفاصيل العطل<textarea id="details" rows="3"></textarea></label>
+<label class="full">ابعت لمين؟<select id="eng"><option value="201221516674">م. نور</option><option value="201092944290">م. كريم</option></select></label></div></form>
+<div class="panel"><h3>رسالتك</h3><div class="msg" id="preview"></div><div class="row" style="margin-top:14px"><a class="btn wa" id="send" href="https://wa.me/201221516674" target="_blank" rel="noopener">ابعت على واتساب</a><button type="button" class="btn ghost" id="copyMsg">انسخ الرسالة</button></div></div></div></div></section></main>
+<footer><div class="wrap grid"><div><h3>شركة السراج كول</h3><p>Al-Sarraj Cool<br>Air conditioning and restaurant equipment maintenance</p></div><div><h3>أقسام الموقع</h3><ul><li><a href="index.html">الرئيسية</a></li><li><a href="ac.html">التكييفات</a></li><li><a href="kitchen.html">معدات المطاعم</a></li><li><a href="calculator.html">حاسبة التكييف</a></li><li><a href="clients.html">سابقة الأعمال</a></li><li><a href="about.html">عن الشركة</a></li><li><a href="request.html">اطلب صيانة</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+<div><h3>تواصل</h3><p>م. نور: <span class="ltr">01221516674</span><br>م. كريم: <span class="ltr">01092944290</span><br><span class="ltr">seragcool59@gmail.com</span><br>35 ش عبدالمحسن خطاب، الحفرية، أوسيم، الجيزة</p></div>
+<div><h3>بيانات رسمية</h3><p>سجل تجاري: <span class="ltr">755944798</span><br>بطاقة ضريبية: <span class="ltr">2185446268096001</span></p></div></div></footer>
+<div class="float"><div class="pop" id="floatPop" hidden><a class="btn wa" href="https://wa.me/201221516674" target="_blank" rel="noopener">م. نور</a><a class="btn wa" href="https://wa.me/201092944290" target="_blank" rel="noopener">م. كريم</a></div><button type="button" class="btn wa" id="floatBtn" aria-expanded="false">واتساب</button></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
